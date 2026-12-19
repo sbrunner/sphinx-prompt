@@ -1,5 +1,5 @@
 [tool.ruff]
-target-version = "py312"
+target-version = "py313"
 line-length = 110
 
 [tool.ruff.lint]
@@ -26,7 +26,7 @@ packages = [
 version = "0.0.0"
 
 [tool.poetry.dependencies]
-python = ">=3.12,<4.0"
+python = ">=3.13,<4.0"
 Sphinx = "9.1.0"
 pygments = "2.20.0"
 docutils = "0.22.4"
@@ -80,7 +80,6 @@ classifiers = [
     'Operating System :: OS Independent',
     'Programming Language :: Python',
     'Programming Language :: Python :: 3',
-    'Programming Language :: Python :: 3.12',
     'Programming Language :: Python :: 3.13',
     'Topic :: Documentation',
     'Topic :: Documentation :: Sphinx',
@@ -88,7 +87,7 @@ classifiers = [
     'Typing :: Typed',
 ]
 authors = [{name = "Stéphane Brunner",email = "stephane.brunner@gmail.com"}]
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 dependencies = ["Sphinx", "pygments", "docutils", "idna", "urllib3", "certifi", "jinja2", "requests>=2.32.4"]
 
 [project.urls]
