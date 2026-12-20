@@ -131,7 +131,7 @@ span.prompt1:before {
 span.prompt1:before {
   content: "$ ";
 }
-</style><span class="prompt1">lexer<span class="w"> </span><span class="m">1</span><span class="w"> </span><span class="m">2</span><span class="w"> </span><span class="s2">&quot;tree&quot;</span></span>
+</style><span class="prompt1">lexer<span class="w"> </span><span class="m">1</span><span class="w"> </span><span class="m">2</span><span class="w"> </span><span class="s2">"tree"</span></span>
 </pre></div></div>""",
     ],
     [

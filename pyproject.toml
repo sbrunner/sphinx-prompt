@@ -27,10 +27,10 @@ version = "0.0.0"
 
 [tool.poetry.dependencies]
 python = ">=3.13,<4.0"
-Sphinx = "9.1.0"
-pygments = "2.20.0"
-docutils = "0.22.4"
-idna = "3.16"
+Sphinx = "9.2.0"
+pygments = "2.21.0"
+docutils = "0.23.1"
+idna = "3.22"
 urllib3 = "2.8.0"
 certifi = "2026.11.20"
 jinja2 = "3.1.6"
@@ -39,8 +39,8 @@ jinja2 = "3.1.6"
 prospector = { version = "1.20.1", extras = ["with_bandit", "with_mypy", "with_pyroma", "with_ruff"] }
 prospector-profile-utils = "1.27.0"
 prospector-profile-duplicated = "1.12.0"
-pytest = "9.0.3"
-types-docutils = "0.22.3.20260518"
+pytest = "9.2.0"
+types-docutils = "0.23.1.20261212"
 ruff = "0.17.6"
 pylint = "4.1.4"
 
@@ -95,5 +95,5 @@ repository = "https://github.com/sbrunner/sphinx-prompt"
 "Bug Tracker" = "https://github.com/sbrunner/sphinx-prompt/issues"
 
 [build-system]
-requires = ["poetry-core==2.4.0", "poetry-dynamic-versioning[plugin]==1.10.0"]
+requires = ["poetry-core==2.5.0", "poetry-dynamic-versioning[plugin]==1.10.2"]
 build-backend = "poetry.core.masonry.api"
