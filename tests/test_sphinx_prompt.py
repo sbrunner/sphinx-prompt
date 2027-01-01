@@ -1,4 +1,4 @@
-# Copyright (c) 2013-2026, Stéphane Brunner
+# Copyright (c) 2013-2027, Stéphane Brunner
 
 from io import StringIO
 
