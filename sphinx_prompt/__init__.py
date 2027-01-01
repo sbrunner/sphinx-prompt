@@ -1,5 +1,5 @@
 #!/usr/bin/python
-# Copyright (c) 2013-2026, Stéphane Brunner
+# Copyright (c) 2013-2027, Stéphane Brunner
 
 # Copyright (c) 2026, Stéphane Brunner
 
