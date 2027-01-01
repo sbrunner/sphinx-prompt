@@ -104,7 +104,7 @@ repos:
           - ruff==0.17.6 # pypi
           - pylint[spelling]==4.1.4 # pypi
   - repo: https://github.com/renovatebot/pre-commit-hooks
-    rev: 44.258.3
+    rev: 45.51.1
     hooks:
       - id: renovate-config-validator
   - repo: https://github.com/sbrunner/jsonschema-validator
